@@ -2,6 +2,9 @@
 
 Production AI systems, stateful multi-agent platforms, observability tooling, and full-stack web applications built with Python, FastAPI, Next.js 15, TypeScript, LangGraph, OpenTelemetry, Qdrant, PostgreSQL, Neo4j, and Docker.
 
+> **Available for Async Backend Sprints (Python • FastAPI • Supabase):** 48h Local-Only Security Audits ($60), Staging-Branch Bug Fixes & Pytest ($180), and CI Hardening ($350) — 100% async, zero cloud code uploads.
+> **Proof:** [Sample Security Audit Scorecard (PDF)](https://github.com/rounakkumarsah/ASEP/blob/main/FastAPI_Supabase_Sample_Security_Audit_Scorecard.pdf) • [Fiverr (@rounaksah429)](http://www.fiverr.com/s/Nedrdlp)
+
 ### Technical Focus & Core Stack
 
 - **Agentic AI, RAG & Observability**: LangGraph (`StateGraph`, `interrupt()`), Model Context Protocol (MCP), OpenTelemetry (`gen_ai.*` OTLP), RAG Pipelines, Tool Calling, OpenAI, Google Gemini, Anthropic Claude, Pydantic v2, PyMuPDF, PaddleOCR
